@@ -1,0 +1,46 @@
+{
+  "upcoming": {
+    "id": "br-113-christmas-new-year-bumper-2027",
+    "code": "BR-113",
+    "name": {
+      "en": "Christmas New Year Bumper 2027",
+      "ml": "ക്രിസ്മസ് ന്യൂ ഇയർ ബമ്പർ 2027",
+      "ta": "கிறிஸ்துமஸ் நியூ இயர் பம்பர் 2027",
+      "hi": "क्रिसमस न्यू ईयर बंपर 2027"
+    },
+    "drawDate": "2027-02-01",
+    "ticketPrice": 450,
+    "prizes": [
+      {
+        "tier": "1st",
+        "amount": 250000000,
+        "count": 1
+      },
+      {
+        "tier": "consolation",
+        "amount": 100000,
+        "count": 11
+      },
+      {
+        "tier": "2nd",
+        "amount": 10000000,
+        "count": 24
+      },
+      {
+        "tier": "3rd",
+        "amount": 1000000,
+        "count": 24
+      },
+      {
+        "tier": "4th",
+        "amount": 300000,
+        "count": 0
+      },
+      {
+        "tier": "5th",
+        "amount": 100000,
+        "count": 0
+      }
+    ]
+  }
+}
